@@ -5,8 +5,8 @@ generator client {
 
 datasource db {
   provider  = "postgresql"
-  url       = env("DATABASE_URL")   // pooled connection (runtime) e.g. Supabase :6543 ?pgbouncer=true
-  directUrl = env("DIRECT_URL")     // direct connection (prisma db push / migrate) e.g. :5432
+  url       = env("DATABASE_URL")   // pooled (runtime). Supabase: :6543 ?pgbouncer=true
+  directUrl = env("DIRECT_URL")     // direct (db push / migrate). Supabase: :5432 — set it equal to DATABASE_URL if you have no pooler (Neon/local)
 }
 
 model User {
