@@ -29,6 +29,7 @@
     "bcryptjs": "^2.4.3",
     "gsap": "^3.12.5",
     "jose": "^5.9.6",
+    "lucide-react": "^1.47.0",
     "next": "^15.1.0",
     "postcss": "^8.4.49",
     "prisma": "^5.22.0",
@@ -39,7 +40,6 @@
     "typescript": "^5.7.2",
     "zod": "^3.23.8"
   },
-  "devDependencies": {},
   "allowScripts": {
     "@prisma/client": true,
     "@prisma/engines": true,
