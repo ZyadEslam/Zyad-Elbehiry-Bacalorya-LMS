@@ -1,11 +1,13 @@
+// Prisma schema — PostgreSQL (production/Vercel). For local SQLite dev: cp prisma/schema.sqlite.prisma prisma/schema.prisma
 // Prisma schema — SQLite for development. For production switch provider to "postgresql".
 generator client {
   provider = "prisma-client-js"
 }
 
 datasource db {
-  provider = "sqlite"
-  url      = env("DATABASE_URL")
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")   // pooled (runtime). Supabase: :6543 ?pgbouncer=true
+  directUrl = env("DIRECT_URL")     // direct (db push / migrate). Defaults to DATABASE_URL via prisma/env.cjs
 }
 
 model User {
