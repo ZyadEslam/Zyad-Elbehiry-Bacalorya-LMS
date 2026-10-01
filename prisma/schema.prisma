@@ -1,13 +1,12 @@
-// Prisma schema — PostgreSQL (production/Vercel). For local SQLite dev: cp prisma/schema.sqlite.prisma prisma/schema.prisma
+// Copy this over schema.prisma for production PostgreSQL:  cp prisma/schema.postgres.prisma prisma/schema.prisma
 // Prisma schema — SQLite for development. For production switch provider to "postgresql".
 generator client {
   provider = "prisma-client-js"
 }
 
 datasource db {
-  provider  = "postgresql"
-  url       = env("DATABASE_URL")   // pooled (runtime). Supabase: :6543 ?pgbouncer=true
-  directUrl = env("DIRECT_URL")     // direct (db push / migrate). Defaults to DATABASE_URL via prisma/env.cjs
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
 }
 
 model User {
@@ -21,6 +20,8 @@ model User {
   lastSeenAt   DateTime?
   progress     Progress[]
   quizResults  QuizResult[]
+  homework     HomeworkAttempt[]
+  exams        ExamAttempt[]
 }
 
 model Progress {
@@ -45,4 +46,34 @@ model QuizResult {
   correct    Boolean
   createdAt  DateTime @default(now())
   user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model HomeworkAttempt {
+  id         String   @id @default(cuid())
+  userId     String
+  sessionNum Int
+  answers    String   // JSON
+  score      Int
+  total      Int
+  selfScore  Int      @default(0) // essay self-check
+  selfMax    Int      @default(0)
+  durationSec Int     @default(0)
+  createdAt  DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  @@index([userId, sessionNum])
+}
+
+model ExamAttempt {
+  id          String   @id @default(cuid())
+  userId      String
+  examId      Int
+  answers     String   // JSON
+  score       Int
+  total       Int
+  selfScore   Int      @default(0)
+  selfMax     Int      @default(0)
+  durationSec Int      @default(0)
+  createdAt   DateTime @default(now())
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  @@unique([userId, examId])
 }

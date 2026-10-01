@@ -20,6 +20,8 @@ model User {
   lastSeenAt   DateTime?
   progress     Progress[]
   quizResults  QuizResult[]
+  homework     HomeworkAttempt[]
+  exams        ExamAttempt[]
 }
 
 model Progress {
@@ -44,4 +46,34 @@ model QuizResult {
   correct    Boolean
   createdAt  DateTime @default(now())
   user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model HomeworkAttempt {
+  id         String   @id @default(cuid())
+  userId     String
+  sessionNum Int
+  answers    String   // JSON
+  score      Int
+  total      Int
+  selfScore  Int      @default(0) // essay self-check
+  selfMax    Int      @default(0)
+  durationSec Int     @default(0)
+  createdAt  DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  @@index([userId, sessionNum])
+}
+
+model ExamAttempt {
+  id          String   @id @default(cuid())
+  userId      String
+  examId      Int
+  answers     String   // JSON
+  score       Int
+  total       Int
+  selfScore   Int      @default(0)
+  selfMax     Int      @default(0)
+  durationSec Int      @default(0)
+  createdAt   DateTime @default(now())
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  @@unique([userId, examId])
 }

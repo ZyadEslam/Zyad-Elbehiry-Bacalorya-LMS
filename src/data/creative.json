@@ -1,0 +1,956 @@
+{
+ "1": {
+  "cover": "/img/s01-cover.png",
+  "scenes": [
+   {
+    "pos": "after:hook",
+    "title": "مشهد ١ — جدّك وأنت",
+    "img": "/img/s01-scene1.png",
+    "q": "جدّك بعت جواب لخاله في الصعيد سنة 1975… وصل بعد أسبوعين. إنت بعت Voice Note لصاحبك دلوقتي… وصل في ثانية. إيه اللي اتغيّر بالظبط؟ مش الورق ولا الموبايل بس!",
+    "think": [
+     "السرعة بس؟",
+     "ولا الأجهزة؟",
+     "ولا طريقة حياتنا كلها؟"
+    ],
+    "reveal": "اللي اتغيّر هو البنية التحتية كلها: من حاسبات ضخمة لمعامل، لحاسبات شخصية، للإنترنت، للموبايل، للسحابة. كل مرحلة ضاعفت السرعة وقلّلت التكلفة… وده بالظبط اللي الكتاب بيسمّيه «المراحل الخمس لتطوّر تكنولوجيا المعلومات».",
+    "link": "Timeline",
+    "prompt": "Split scene: on the left an elderly Egyptian grandfather in a galabeya writing a paper letter by a kerosene lamp and dropping it in a red post box; on the right his teenage grandson sending a voice note from a smartphone while riding the Cairo metro, both smiling."
+   },
+   {
+    "pos": "after:chart",
+    "title": "مشهد ٢ — الشريحة اللي بتتزنق",
+    "img": "/img/s01-scene2.png",
+    "q": "لو كل سنتين بنحط ضعف عدد الترانزستورات في نفس الشريحة… هنفضل نصغّر لحد ما نوصل لإيه؟ وإيه اللي ممكن «يهرب» من الترانزستور لما يبقى أصغر من كام ذرّة؟",
+    "think": [
+     "الحرارة",
+     "تسرّب التيار",
+     "ظاهرة النفق الكمومي"
+    ],
+    "reveal": "الصورة بتقول كل حاجة: الزحمة بتولّد حرارة، والتيار بيبدأ يتسرّب (Leakage Current)، ولما نوصل لمقاييس ذرّية الإلكترون بيعدّي من الحاجز زي ما هو — ده «النفق الكمومي». عشان كده قانون مور بيتباطأ، والحل بقى تعدد الأنوية والمعالجة المتوازية مش التصغير بس.",
+    "link": "Moore's Law limits",
+    "prompt": "A giant magnifying glass over a tiny silicon microchip; inside the chip, thousands of tiny transistors packed like a crowded Cairo street market, with a few transistors glowing red hot from heat and a small drop of electricity leaking between them."
+   },
+   {
+    "pos": "before:quiz",
+    "title": "مشهد ٣ — القرية اللي اتوصّلها إنترنت",
+    "img": "/img/s01-scene3.png",
+    "q": "قرية ما كانش فيها إنترنت خالص… النهارده اتوصّلها فايبر سريع ودفع إلكتروني. تتوقّع إيه أول حاجتين هيتغيّروا في يوم الناس؟ وإيه التحدّي الجديد اللي ممكن يظهر؟",
+    "think": [
+     "بيع المحصول أونلاين",
+     "تعليم عن بعد",
+     "تحدّي: الفجوة الرقمية وكبار السن"
+    ],
+    "reveal": "التغيّرات: تجارة إلكترونية ودفع غير نقدي (الكشك بالـ QR)، وتعليم إلكتروني (البنت تحت النخلة)، وتطبيب عن بُعد. التحدّي: مش كل الناس عندها المهارة أو الجهاز — «الفجوة الرقمية» والأمان الرقمي. وده سؤال امتحان نموذجي من الكتاب!",
+    "link": "Social change",
+    "prompt": "An Egyptian Nile delta village: a farmer in a field holding a tablet showing crop data, a small grocery kiosk with a QR payment sign, a girl attending an online class on a laptop under a palm tree, a fiber-optic cable running along the canal."
+   }
+  ],
+  "sparks": [
+   {
+    "pos": "after:cards",
+    "q": "سؤال مفاجئ: الواقع المعزّز والواقع الافتراضي… لو لابس نضّارة وبتشوف الأهرامات قدّامك وإنت قاعد في أوضتك — ده AR ولا VR؟",
+    "reveal": "VR — لأنك جوّه بيئة مولّدة بالكامل. لو كنت واقف قدّام الهرم فعلًا والنضّارة ضافت عليه معلومات تاريخية، ده AR (بيضيف على الواقع). الكلمة المفتاحية: «يضيف» = معزّز، «يغمرك» = افتراضي."
+   },
+   {
+    "pos": "after:compare",
+    "q": "سؤال مفاجئ: الكيوبت بيحمل 0 و1 في نفس الوقت… يعني الحاسب الكمومي أسرع في كل حاجة؟",
+    "reveal": "لأ! ده الفخ المفضّل في الامتحان. الحوسبة الكمومية بتسرّع أنواع محدّدة من المسائل (زي تحليل الأعداد الكبيرة ومحاكاة الجزيئات)، لكنها مش بتسرّع كل الحسابات. حاسبك العادي أسرع في فتح فيديو!"
+   }
+  ],
+  "story": {
+   "pos": "after:objectives",
+   "title": "الحكاية من الأول — بالمصري",
+   "paras": [
+    "تخيّل إنك عايش في الأربعينات. الحاسب الوحيد في الدنيا اسمه ENIAC، حجمه أوضة كاملة، وبيشتغل بصمامات بتسخن وتبوّظ. مكانش حد يحلم إنه يبقى في جيبك.",
+    "بعدها بعشرين سنة ظهر الترانزستور والدوائر المتكاملة، وراجل اسمه <b>جوردون مور</b> لاحظ حاجة غريبة: عدد الترانزستورات في الشريحة بيتضاعف كل سنتين تقريبًا. دي مش قانون فيزياء — دي <b>ملاحظة تجريبية</b> فضلت صح لعقود.",
+    "النتيجة؟ في السبعينات والتمانينات الحاسب الشخصي دخل البيوت، في التسعينات الإنترنت بقى تجاري وظهر الويب، في الألفينات الموبايل الذكي، ومن 2010 السحابة والبيانات الضخمة والذكاء الاصطناعي. كل مرحلة غيّرت الشغل والتعليم والتجارة والصحة… وده موضوع الدرس كله."
+   ]
+  }
+ },
+ "2": {
+  "cover": "/img/s02-cover.png",
+  "scenes": [
+   {
+    "pos": "after:hook",
+    "title": "مشهد ١ — الروبوت اللي بيتعلّم يفرز",
+    "img": "/img/s02-scene1.png",
+    "q": "الروبوت ده شاف 10 صور قطط و10 صور كلاب، ودلوقتي الطفل بيصحّح له غلطة. بعد 10,000 صورة… تتوقّع إيه اللي يحصل؟ وهل هيعرف يفرز «أرنب»؟",
+    "think": [
+     "هيبقى دقيق جدًا في قطط/كلاب",
+     "هيتلغبط في الأرنب",
+     "ليه؟"
+    ],
+    "reveal": "ده بالظبط <b>التعلّم الآلي (Machine Learning)</b>: النظام بيتعلّم من أمثلة + تصحيح (بيانات موسومة)، ومع آلاف الأمثلة بيبقى دقيق جدًا في المهمة اللي اتدرّب عليها. لكن الأرنب؟ ماشفوش قبل كده — هيحطّه في أقرب فئة شافها. الدرس: الـ AI شاطر في اللي اتدرّب عليه بس.",
+    "link": "ML",
+    "prompt": "A simple robot sitting on a carpet in an Egyptian living room, a pile of mixed photos of cats and dogs in front of it, placing photos into two labeled-by-color trays (red tray, grey tray), some photos placed wrong, a child next to it pointing at a mistake."
+   },
+   {
+    "pos": "after:network",
+    "title": "مشهد ٢ — الشبكة اللي بتشوف",
+    "img": "/img/s02-scene2.png",
+    "q": "الورقة فيها رقم مكتوب بخط إيد، دخلت في «ماكينة طبقات»، وكل طبقة نوّرت نقط مختلفة، وفي الآخر لمبة واحدة من عشرة نوّرت. إيه اللي الطبقات بتعمله جوّه؟ وليه لمبة واحدة بس؟",
+    "think": [
+     "الطبقة الأولى بتشوف خطوط",
+     "اللي بعدها بتركّب أشكال",
+     "الأخيرة بتقرّر الرقم"
+    ],
+    "reveal": "ده <b>التعلّم العميق (Deep Learning)</b> بشبكة عصبية: طبقة الإدخال بتاخد البكسلات، الطبقات المخفية بتستخرج سمات (خطوط ← زوايا ← شكل الرقم)، وطبقة الإخراج فيها 10 خلايا (0–9) — اللي احتمالها أعلى هي اللي «تنوّر». الأوزان بين الخلايا هي اللي اتعدّلت أثناء التدريب.",
+    "link": "Neural network",
+    "prompt": "A handwritten Arabic-looking numeral seven on a small card entering a translucent machine made of layered glass panels; each panel lights up small dots in patterns; at the far end a single red lamp glows above one of ten output slots."
+   },
+   {
+    "pos": "before:quiz",
+    "title": "مشهد ٣ — المولّد اللي بيألّف",
+    "img": "/img/s02-scene3.png",
+    "q": "الروبوت رسم لوحة النيل حلوة جدًا… بس الهرم عايم في المية والنخلة مقلوبة. النوع ده من الذكاء الاصطناعي اسمه إيه؟ وإيه اسم «الغلطة الواثقة» دي؟",
+    "think": [
+     "Generative AI",
+     "Hallucination",
+     "ليه بيحصل؟"
+    ],
+    "reveal": "<b>الذكاء الاصطناعي التوليدي (Generative AI)</b> بيولّد محتوى جديد (نص/صور/كود) من أنماط اتعلّمها. لما ينتج حاجة تبدو منطقية بس غلط اسمها <b>الهلوسة (Hallucination)</b>. عشان كده دايمًا: راجع المخرجات، خصوصًا في المعلومات والأرقام.",
+    "link": "GenAI",
+    "prompt": "A robot artist at an easel painting a landscape of the Nile with felucca boats, but the pyramids appear floating in the river and a palm tree grows upside down; a human reviewer with a clipboard raising an eyebrow."
+   }
+  ],
+  "sparks": [
+   {
+    "pos": "after:nested",
+    "q": "سؤال مفاجئ: كل Deep Learning هو Machine Learning… بس هل كل Machine Learning هو Deep Learning؟",
+    "reveal": "لأ. الدوائر متداخلة: AI ⊃ ML ⊃ DL ⊃ GenAI. التعلّم العميق نوع من التعلّم الآلي بيستخدم شبكات عصبية بطبقات كتيرة. في امتحان الترتيب ده بييجي كسؤال «أيهما أشمل؟»"
+   },
+   {
+    "pos": "after:compare",
+    "q": "سؤال مفاجئ: لو دخّلت للنموذج بيانات تدريب كلها صور نهارية… وبعدين جرّبته بالليل؟",
+    "reveal": "هيفشل أو تقل دقته جدًا — لأن جودة وتنوّع بيانات التدريب بتحدّد جودة النموذج. القاعدة الذهبية: Garbage in, garbage out. ودي أول خطوة في مراحل تطوير النموذج: جمع البيانات وتجهيزها."
+   }
+  ],
+  "story": {
+   "pos": "after:objectives",
+   "title": "يعني إيه «يتعلّم»؟ — بالمصري",
+   "paras": [
+    "البرمجة التقليدية زي وصفة الكشري: إنت بتكتب الخطوات واحدة واحدة، والجهاز بينفّذ حرفيًا. لو جالك طبق جديد مش في الوصفة — مش هيعرف.",
+    "<b>التعلّم الآلي</b> عكس كده: إنت مش بتكتب القواعد، إنت بتدّي الجهاز آلاف الأمثلة مع الإجابة الصح، وهو يستنتج القواعد لوحده. زي ما طفل بيتعلّم يفرّق بين القطة والكلب من غير ما حد يشرح له «القطة ودانها مدبّبة».",
+    "ولما الأمثلة تبقى معقّدة (صور، صوت، لغة)، بنستخدم <b>شبكات عصبية</b> بطبقات كتير — وده <b>التعلّم العميق</b>. ولما نخلّي النموذج يولّد حاجة جديدة مش بس يصنّف — ده <b>التوليدي</b>. كل ده تحت مظلّة واحدة اسمها الذكاء الاصطناعي."
+   ]
+  }
+ },
+ "3": {
+  "cover": "/img/s03-cover.png",
+  "scenes": [
+   {
+    "pos": "after:hook",
+    "title": "مشهد ١ — الروبوت في غرفة الأشعة",
+    "img": "/img/s03-scene1.png",
+    "q": "الروبوت حدّد بقعة في الأشعة وقال «احتمال 92% ورم». الدكتورة واقفة بتفكّر. السؤال: مين اللي يمضي على التقرير النهائي؟ وليه؟",
+    "think": [
+     "الروبوت أدق",
+     "الدكتورة مسؤولة",
+     "ولا الاتنين؟"
+    ],
+    "reveal": "الدكتورة. الـ AI ممتاز في <b>اكتشاف الأنماط</b> بسرعة ودقة، لكنه مش معصوم: ممكن يتأثر ببيانات ناقصة أو متحيّزة. القاعدة في الكتاب: <b>كل ما القرار أعلى تأثيرًا، زادت أهمية المراجعة البشرية</b>. الروبوت بيساعد — مش بيقرّر.",
+    "link": "Human oversight",
+    "prompt": "A doctor in an Egyptian public hospital examining a chest X-ray; beside her a slim robot assistant projects a soft red circle on one area of the X-ray; the doctor holds a pen hovering over a report, undecided."
+   },
+   {
+    "pos": "after:flow",
+    "title": "مشهد ٢ — المصنع اللي بيتنبّأ بالعطل",
+    "img": "/img/s03-scene2.png",
+    "q": "الماكينة لسه شغّالة كويس، بس الحسّاس نوّر أحمر والفني ماشي ناحيتها بهدوء. إيه اللي الـ AI شافه ومحدش شافه؟ والنوع ده من الصيانة اسمه إيه؟",
+    "think": [
+     "اهتزاز غير طبيعي",
+     "حرارة زايدة",
+     "نمط بيسبق العطل"
+    ],
+    "reveal": "<b>الصيانة التنبؤية (Predictive Maintenance)</b>: النظام بيحلّل بيانات الحساسات (حرارة، اهتزاز، سرعة) ويتعرّف على النمط اللي بيسبق العطل — فيتصلّح قبل ما يقف الإنتاج. ده مثال الكتاب الأساسي في قطاع التصنيع.",
+    "link": "Industry",
+    "prompt": "Inside a modern Egyptian textile factory: a row of large weaving machines; one machine has a small sensor glowing red and tiny vibration waves drawn around it; a technician with a tablet walks toward it calmly before anything breaks."
+   },
+   {
+    "pos": "before:quiz",
+    "title": "مشهد ٣ — المكتبة اللي بتقترح كتب",
+    "img": "/img/s03-scene3.png",
+    "q": "مكتبة المدرسة عملت نظام يقترح كتب للطلبة. إيه البيانات اللي النظام بيستخدمها؟ وإيه الاحتياط الواحد اللي لازم المدرسة تاخده؟",
+    "think": [
+     "سجل الاستعارة",
+     "تشابه الطلبة",
+     "الخصوصية!"
+    ],
+    "reveal": "ده <b>نظام توصية</b>: بيتنبّأ بالتفضيلات من السلوك السابق (إيه اللي استعرته + إيه اللي استعاره طلبة شبهك). الاحتياط: <b>خصوصية</b> سجلات الاستعارة — متتشافش بالاسم، وتحيّز التوصيات (ميفضلش يرشّح نفس النوع). سؤال كتاب حرفي!",
+    "link": "Recommendation",
+    "prompt": "A school library in Egypt: a student at a terminal, the screen shows three book covers (no text) being suggested; behind the screen, faint threads connect these books to other students' borrowing cards, drawn as a subtle network."
+   }
+  ],
+  "sparks": [
+   {
+    "pos": "after:compare",
+    "q": "سؤال مفاجئ: «الترجمة الآلية هي نظام يترجم فيه البشر اللغات يدويًا» — صح ولا غلط؟",
+    "reveal": "غلط طبعًا — والجملة دي جت حرفيًا كخيار خطأ في تمارين الكتاب. الترجمة الآلية (Google Translate / DeepL) نظام ذكاء اصطناعي بيترجم تلقائيًا. خلّي بالك من الخيارات اللي بتقلب التعريف."
+   },
+   {
+    "pos": "after:table",
+    "q": "سؤال مفاجئ: نظام توصية فيديوهات اقترح لك 20 فيديو كلهم نفس الفكرة… ده نجاح ولا مشكلة؟",
+    "reveal": "الاتنين! نجاح في التنبؤ بتفضيلك، لكن مشكلة اسمها «فقاعة الترشيح»: النظام بيكرّر اللي بتحبه ويحبسك فيه. ده أحد أسباب «ما يتطلب الحذر»: التحيّز وعدم التنوّع."
+   }
+  ],
+  "story": {
+   "pos": "after:objectives",
+   "title": "الـ AI في يومك من الصبح — بالمصري",
+   "paras": [
+    "صحيت على المنبّه، فتحت الموبايل بوشّك — ده <b>تعرّف على الوجه</b>. سألت المساعد الصوتي عن الجو — ده <b>تعرّف على الكلام وفهم أوامر</b>. فتحت يوتيوب لقيت فيديو زي اللي بتحبه — ده <b>نظام توصية</b>. جالك رسالة بالإنجليزي ترجمتها — <b>ترجمة آلية</b>. ولسه الساعة 8 الصبح!",
+    "في الشغل الكبير الموضوع أعمق: المستشفى بيحلّل الأشعة، المزارع بيكشف الآفات من صورة ورقة، المصنع بيتنبّأ بالعطل قبل ما يحصل، وشركة التوصيل بتحسب أسرع مسار. أربع قطاعات لازم تحفظهم: <b>صحة، زراعة، تصنيع، لوجستيات</b>.",
+    "والسؤال اللي بيفرّق الطالب الشاطر: الـ AI بيبرع في إيه؟ (اكتشاف أنماط، تعرّف، تنبّؤ، توليد). وإمتى نحتار معاه؟ (أحكام أخلاقية، بيانات شخصية، قرارات مصيرية). الدرس كله بين السطرين دول."
+   ]
+  }
+ },
+ "4": {
+  "cover": "/img/s04-cover.png",
+  "scenes": [
+   {
+    "pos": "after:hook",
+    "title": "مشهد ١ — الروبوت اللي بيختار الموظفين",
+    "img": "/img/s04-scene1.png",
+    "q": "الروبوت بيفرز السير الذاتية… والكومة المقبولة كلها شبه بعض، والمرفوضة فيها تنوّع. الروبوت اتدرّب على أرشيف توظيف الشركة من 20 سنة. إيه اللي حصل؟ ومين المسؤول؟",
+    "think": [
+     "الروبوت عنصري؟",
+     "ولا البيانات؟",
+     "ولا اللي صمّمه؟"
+    ],
+    "reveal": "ده <b>التحيّز الخوارزمي (Algorithmic Bias)</b>: الأرشيف القديم فيه تحيّز بشري، والنموذج تعلّمه وكرّره بثقة. المسؤولية موزّعة: المطوّر (فحص البيانات)، الشركة المشغّلة (اختبار النتائج عبر الفئات)، والمستخدم (مراجعة القرار). الجملة الذهبية: <b>الذكاء الاصطناعي يكرّر تحيّز بياناته</b>.",
+    "link": "Bias",
+    "prompt": "A hiring office: a robot sorting a stack of CVs into two piles; the accepted pile is visibly all identical-looking figures, the rejected pile is diverse; an HR manager looking at the piles with a worried expression; a dusty old archive box labeled only by a red stripe feeding the robot."
+   },
+   {
+    "pos": "after:flow",
+    "title": "مشهد ٢ — الصندوق الأسود",
+    "img": "/img/s04-scene2.png",
+    "q": "الشخص قدّم طلب قرض للصندوق الأسود، وخرج له «مرفوض» من غير سبب. جنبه صندوق زجاجي بيوضّح ليه. الفرق بين الاتنين اسمه إيه في الكتاب؟ وإيه المبدأ الأخلاقي اللي بيحقّقه الصندوق الزجاجي؟",
+    "think": [
+     "Black box",
+     "XAI",
+     "الشفافية"
+    ],
+    "reveal": "الصندوق الأسود = نظام قراراته مش مفهومة. الحل اسمه <b>الذكاء الاصطناعي القابل للتفسير (XAI)</b> وبيحقّق مبدأ <b>الشفافية</b>. وفي الكتاب: الشفافية بتشرح «ليه»، أما <b>المساءلة</b> فبتحدّد «مين يتحاسب».",
+    "link": "Transparency",
+    "prompt": "A sealed matte black cube on a pedestal with a single red light; a person inserts a document on one side and receives a stamped rejection on the other side; the person peers at the cube trying to see inside; next to it an identical cube made of transparent glass showing visible gears and labeled levers."
+   },
+   {
+    "pos": "before:quiz",
+    "title": "مشهد ٣ — كاميرا الحضور",
+    "img": "/img/s04-scene3.png",
+    "q": "المدرسة ركّبت كاميرا تعرّف على الوجه لتسجيل الحضور. الكاميرا غلطت في طالب وسجّلته غايب. اذكر فايدة واحدة للمدرسة، وقلق واحد للخصوصية، ومين المسؤول عن الغلط؟",
+    "think": [
+     "توفير وقت",
+     "تخزين صور الوشوش!",
+     "المدرسة ولا الشركة؟"
+    ],
+    "reveal": "الفايدة: حضور تلقائي سريع. القلق: تخزين بيانات حيوية للأطفال وتتبّعهم. المسؤولية: <b>المدرسة</b> هي اللي اختارت واستخدمت النظام فتتحمّل المساءلة أمام الطالب، والشركة مسؤولة عن جودة النظام أمام المدرسة. سؤال امتحان نموذجي من تمارين الدرس.",
+    "link": "Privacy & accountability",
+    "prompt": "A school gate in Egypt in the morning: students passing under a camera that draws soft frames around faces; one student's frame is red with a question mark shape made of light, a confused teacher holding an attendance sheet; a small padlock drawn over a server in the corner."
+   }
+  ],
+  "sparks": [
+   {
+    "pos": "after:cards",
+    "q": "سؤال مفاجئ: «التحيّز الخوارزمي ناتج عن سرعة معالجة الذكاء الاصطناعي» — إيه رأيك؟",
+    "reveal": "غلط — وده خيار خاطئ شهير في الكتاب. التحيّز بييجي من: بيانات التدريب، أو تصميم النظام، أو طريقة الاستخدام، أو السياق البشري والاجتماعي. السرعة ملهاش علاقة."
+   },
+   {
+    "pos": "after:compare",
+    "q": "سؤال مفاجئ: لو عندك المبادئ الأربعة — عدالة، شفافية، خصوصية، مساءلة — أنهي واحد الأصعب تحقيقه فعليًا؟",
+    "reveal": "مفيش إجابة واحدة، بس أقوى حجة: <b>المساءلة</b> — لأن مفيش معيار واحد يوزّع المسؤولية بين المطوّر والشركة والمستخدم في كل السياقات. لو جت مقالي: اعرض رأيك + سبب + مثال."
+   }
+  ],
+  "story": {
+   "pos": "after:objectives",
+   "title": "ليه الذكاء الاصطناعي محتاج أخلاق؟ — بالمصري",
+   "paras": [
+    "الـ AI مش بيكره حد ولا بيحب حد. بس هو <b>مراية للبيانات</b> اللي اتعلّم منها. لو المراية معوجّة، الصورة هتطلع معوجّة — وبثقة! دي مشكلة <b>العدالة</b>.",
+    "وأحيانًا حتى اللي صمّمه ما يعرفش يشرح ليه اتخذ قرار معيّن — ده <b>الصندوق الأسود</b>، وعلاجه <b>الشفافية</b> و XAI. وطبعًا عشان يشتغل محتاج بياناتك… فتدخل <b>الخصوصية</b>. ولما يغلط — مين نحاسب؟ دي <b>المساءلة</b>.",
+    "الكتاب لخّصها في معادلة واحدة لازم تحفظها: <b>ذكاء اصطناعي مسؤول = عدالة + شفافية + خصوصية + مساءلة</b>. أي سؤال في الدرس ده بيرجع للأربعة دول."
+   ]
+  }
+ },
+ "5": {
+  "cover": "/img/s05-cover.png",
+  "scenes": [
+   {
+    "pos": "after:hook",
+    "title": "مشهد ١ — الكافيه والـ Wi-Fi المجاني",
+    "img": "/img/s05-scene1.png",
+    "q": "الطالب بيدخّل باسورد الإيميل على Wi-Fi الكافيه المجاني، وفي حد في الركن بـ«شبكة» بيلقّط البيانات الطايرة. لو الموقع HTTP عادي — هيشوف إيه؟ ولو HTTPS — هيشوف إيه؟",
+    "think": [
+     "HTTP: كل حاجة نص واضح",
+     "HTTPS: حروف مشفّرة",
+     "إيه الفرق؟ حرف S"
+    ],
+    "reveal": "HTTP بيبعت كل حاجة <b>نص واضح (Plaintext)</b> — الباسورد هيتقرأ. HTTPS = HTTP فوق طبقة <b>TLS</b>: البيانات مشفّرة، فاللي بيتلقّط هو حروف ملهاش معنى. القفل في المتصفح معناه: تشفير + التحقق من هوية الموقع بشهادة رقمية.",
+    "link": "HTTPS",
+    "prompt": "A busy Cairo cafe: a student typing a password on a laptop connected to free Wi-Fi; above the tables, thin lines of data float through the air like paper notes; one person at a corner table with a laptop quietly catching the floating notes with a net."
+   },
+   {
+    "pos": "after:flow",
+    "title": "مشهد ٢ — المصافحة قبل الكلام",
+    "img": "/img/s05-scene2.png",
+    "q": "قبل ما المتصفح يبعت أي بيانات، هو والسيرفر بيعملوا «مصافحة». السيرفر ورّى شهادة بختم أحمر، والمتصفح بعت مفتاح جوّه صندوق مقفول. ليه مش بيستخدموا التشفير غير المتماثل طول الجلسة؟ وليه الشهادة مهمة؟",
+    "think": [
+     "غير المتماثل بطيء",
+     "المتماثل سريع",
+     "الشهادة = هوية موثّقة"
+    ],
+    "reveal": "ده <b>TLS Handshake</b>: الشهادة من جهة موثوقة (CA) بتثبت إن السيرفر هو فعلًا اللي بيدّعيه. بعدها بيتفقوا على <b>مفتاح جلسة متماثل</b> — لأنه أسرع بكتير للبيانات الكتيرة. غير المتماثل بيتستخدم بس لتبادل المفتاح بأمان.",
+    "link": "TLS",
+    "prompt": "Two characters meeting at a door: a person holding a small open padlock and a server character holding a framed certificate with a red seal; between them a tiny key being passed inside a locked box; a line of people waiting behind them."
+   },
+   {
+    "pos": "before:quiz",
+    "title": "مشهد ٣ — تلات مفاتيح للباب",
+    "img": "/img/s05-scene3.png",
+    "q": "الحرامي سرق الباسورد مكتوبة على ورقة… وبرضه مقدرش يفتح الباب. ليه؟ وإيه أسماء التلات أنواع اللي على الباب؟",
+    "think": [
+     "حاجة تعرفها",
+     "حاجة تملكها",
+     "حاجة إنت هي"
+    ],
+    "reveal": "ده <b>MFA — المصادقة متعددة العوامل</b>: <b>المعرفة</b> (باسورد)، <b>الحيازة</b> (موبايل/كود OTP)، <b>الصفة الحيوية</b> (بصمة). سرقة عامل واحد مش كفاية. سؤال مضمون في الامتحان: صنّف العوامل.",
+    "link": "MFA",
+    "prompt": "A bank vault door in Cairo with three different locks: a keypad, a slot for a phone showing a six-digit code card, and a fingerprint reader; a person opening the door while a thief behind holds only a stolen paper with a password written on it, looking defeated."
+   }
+  ],
+  "sparks": [
+   {
+    "pos": "after:compare",
+    "q": "سؤال مفاجئ: التوقيع الرقمي بيتعمل بالمفتاح العام ولا الخاص؟",
+    "reveal": "بالمفتاح <b>الخاص</b> للمرسِل — والتحقق منه بالمفتاح العام. عشان كده بيحقّق <b>عدم الإنكار (Non-repudiation)</b>: محدش غيرك عنده مفتاحك الخاص، فمتقدرش تنكر إنك إنت اللي وقّعت. (التشفير للسرية بيبقى العكس: بالعام ويفك بالخاص)."
+   },
+   {
+    "pos": "after:table",
+    "q": "سؤال مفاجئ: موقع عليه القفل الأخضر — يبقى آمن 100% ومفيهوش نصب؟",
+    "reveal": "لأ! القفل معناه إن الاتصال مشفّر وإن الموقع هو اللي بيقول إنه هو. لكن موقع نصب ممكن يكون عنده شهادة صحيحة لاسمه الوهمي. HTTPS بيحميك من التنصّت، مش من الاحتيال (Phishing). خلّي بالك من اسم الدومين."
+   }
+  ],
+  "story": {
+   "pos": "after:objectives",
+   "title": "حكاية الجواب المختوم — بالمصري",
+   "paras": [
+    "زمان لما الملك كان يبعت رسالة سرية، كان بيختمها بالشمع. الختم بيعمل حاجتين: محدش يقدر يفتحها من غير ما يبان (<b>السلامة</b>)، وكله يعرف إنها من الملك (<b>الأصالة</b>). الإنترنت محتاج نفس الحاجة بالظبط.",
+    "<b>التشفير</b> بيخلّي الرسالة ملهاش معنى لغير صاحب المفتاح. لو المفتاح واحد للطرفين — <b>متماثل</b> (سريع، بس إزاي نوصّل المفتاح؟). لو مفتاحين عام وخاص — <b>غير متماثل</b> (أبطأ، بس بيحل مشكلة التوصيل). TLS بيستخدم الاتنين: غير المتماثل للتعارف، والمتماثل للكلام.",
+    "و<b>الشهادة الرقمية</b> هي بطاقة الهوية بتاعة الموقع، موقّعة من جهة موثوقة (CA). و<b>التوقيع الرقمي</b> هو الختم بتاعك إنت. و<b>MFA</b> هو إن الباب له أكتر من مفتاح. أربع أفكار — الدرس كله."
+   ]
+  }
+ },
+ "6": {
+  "cover": "/img/s06-cover.png",
+  "scenes": [
+   {
+    "pos": "after:hook",
+    "title": "مشهد ١ — القلعة بسورين",
+    "img": "/img/s06-scene1.png",
+    "q": "السهم اللي جاي من برّه وصل للساحة اللي بين السورين ووقف عند البوابة الداخلية. الساحة دي اسمها إيه في الشبكات؟ وليه بنحط فيها سيرفر الويب والإيميل بالذات مش قاعدة بيانات الموظفين؟",
+    "think": [
+     "DMZ",
+     "لازم يبقوا متاحين للعامة",
+     "لو اتخرقوا الداخلي سليم"
+    ],
+    "reveal": "دي <b>المنطقة المنزوعة السلاح (DMZ)</b>: خدمات لازم الناس توصلها من الإنترنت (ويب، إيميل) بتتحط بين جدارين ناريين. لو اتخرقت، المهاجم لسه برّه الشبكة الداخلية. المسار: الإنترنت ← DMZ ← الشبكة الداخلية، وكل خطوة محتاجة إذن.",
+    "link": "DMZ",
+    "prompt": "A stylized fortress: outer wall with a guarded gate, a courtyard between two walls holding two server towers, an inner keep with office workers; arrows from outside reach only the courtyard; one arrow trying to go further is blocked at the inner gate."
+   },
+   {
+    "pos": "after:layers",
+    "title": "مشهد ٢ — النفق تحت الشارع",
+    "img": "/img/s06-scene2.png",
+    "q": "الموظفة شغّالة من البلكونة، وبياناتها ماشية في «نفق» معتم تحت شارع مليان ناس بيحاولوا يبصّوا. التقنية دي اسمها إيه؟ وإيه العمليتين اللي بتعتمد عليهم؟",
+    "think": [
+     "VPN",
+     "تشفير",
+     "نفقية Tunneling"
+    ],
+    "reveal": "<b>VPN — الشبكة الخاصة الافتراضية</b>: بتعمل <b>نفق (Tunneling)</b> مشفّر عبر شبكة عامة. استخداماتها في الكتاب: Wi-Fi عام، العمل عن بُعد، ربط الفروع. والـ VPN مش بيخفي كل حاجة — بيحمي البيانات في الطريق فقط.",
+    "link": "VPN",
+    "prompt": "An Egyptian employee working from home on a balcony; from her laptop a glowing red opaque tunnel runs under a busy street full of onlookers and reaches the company building; people on the street try to peek but see only the tunnel's solid wall."
+   },
+   {
+    "pos": "before:quiz",
+    "title": "مشهد ٣ — الموظف اللي جوّه ومش متصدَّق",
+    "img": "/img/s06-scene3.png",
+    "q": "الموظف ده جوّه الشركة أصلًا وعنده بطاقة… وبرضه الباب بيتأكد من هويته وجهازه ووقت الدخول. المبدأ ده اسمه إيه؟ وليه اتولد أصلًا؟",
+    "think": [
+     "Zero Trust",
+     "الحدود اتلاشت",
+     "السحابة والعمل عن بعد"
+    ],
+    "reveal": "<b>انعدام الثقة (Zero Trust)</b>: «لا تثق أبدًا، تحقّق دائمًا» — من الهوية + الصلاحيات + السياق (جهاز، مكان، وقت) في كل طلب. اتولد لأن السحابة والعمل عن بُعد والموبايل مسحوا الحدود القديمة بين «جوّه» و«برّه».",
+    "link": "Zero Trust",
+    "prompt": "Inside a company office: an employee already inside the building approaches a filing room, but a checkpoint at the room door asks for a badge, checks the laptop, and looks at a clock showing an unusual hour; a small red indicator light on the door frame."
+   }
+  ],
+  "sparks": [
+   {
+    "pos": "after:cards",
+    "q": "سؤال مفاجئ: الجدار الناري بيحميك من فيروس في ملف نزّلته من إيميل؟",
+    "reveal": "غالبًا لأ. الجدار الناري بيراقب <b>حركة الشبكة</b> حسب قواعد (منافذ، عناوين). الملف اللي نزّلته وفتحته محتاج <b>حماية الأجهزة الطرفية (Endpoint Protection)</b> — مضاد فيروسات وEDR. عشان كده بنقول <b>الدفاع في العمق</b>: طبقات متعددة."
+   },
+   {
+    "pos": "after:compare",
+    "q": "سؤال مفاجئ: لو طبقة واحدة بس تختارها لشركة صغيرة — تختار إيه؟ وليه ده سؤال خطأ؟",
+    "reveal": "السؤال نفسه خطأ لأن جوهر الدرس <b>الدفاع في العمق</b>: مفيش طبقة واحدة كافية. الجدار الناري + حماية الأجهزة + MFA + تحديثات + توعية. في المقالي اكتب إن كل طبقة بتغطّي نقطة ضعف في التانية."
+   }
+  ],
+  "story": {
+   "pos": "after:objectives",
+   "title": "من السور للتحقق المستمر — بالمصري",
+   "paras": [
+    "زمان الشركة كانت مبنى واحد وشبكة واحدة: نحط <b>جدار ناري</b> على الباب وخلاص — اللي جوّه موثوق واللي برّه مشبوه. وبنعمل <b>DMZ</b> للخدمات اللي لازم تبان للناس.",
+    "بعدين الناس بقت تشتغل من البيت (<b>VPN</b>)، والبيانات بقت على <b>السحابة</b>، والموظف بيدخل من موبايله. فين الباب دلوقتي؟ مفيش! الحدود اتلاشت.",
+    "فظهر <b>Zero Trust</b>: متثقش في حد عشان هو «جوّه» — اتحقّق من كل طلب. ومع <b>الدفاع في العمق</b> و<b>حماية الأجهزة الطرفية</b> تبقى عندك استراتيجية كاملة. الامتحان بيحب يسألك: اربط كل أداة بالمشكلة اللي بتحلها."
+   ]
+  }
+ },
+ "7": {
+  "cover": "/img/s07-cover.png",
+  "scenes": [
+   {
+    "pos": "after:hook",
+    "title": "مشهد ١ — الساعة 2 الفجر",
+    "img": "/img/s07-scene1.png",
+    "q": "الساعة 2 الفجر، شاشة بتنوّر أحمر، المهندس بيرد على التليفون، وزميله بيشد كابل الشبكة من لابتوب. إنتوا دلوقتي في أنهي مرحلة من الست؟ وإيه المرحلة اللي حصلت قبل كده ومحدش شافها؟",
+    "think": [
+     "الاكتشاف",
+     "الاحتواء",
+     "الاستعداد كانت قبلها"
+    ],
+    "reveal": "شد الكابل = <b>الاحتواء</b> (منع الانتشار). قبلها: <b>الاكتشاف والتحليل</b> (الشاشة الحمراء). والمرحلة الخفية اللي خلّت الفريق يعرف يتصرّف هي <b>الاستعداد</b>: خطة مكتوبة على الحيطة. الست مراحل: استعداد ← اكتشاف ← احتواء ← استئصال ← تعافي ← دروس مستفادة.",
+    "link": "Incident phases",
+    "prompt": "A dark office at night: a single monitor flashing red, a sleepy IT engineer answering a phone, on the wall a printed plan with six steps drawn as circles, a laptop being unplugged from the network by another colleague."
+   },
+   {
+    "pos": "after:matrix",
+    "title": "مشهد ٢ — جدول الخطر",
+    "img": "/img/s07-scene2.png",
+    "q": "المدير حط «سيرفر مخترق» في المربع الأحمر فوق يمين، و«قهوة اتدلقت على كيبورد» في المربع الرمادي تحت شمال. المحورين إيه؟ وإزاي نحسب الخطر؟",
+    "think": [
+     "الاحتمالية",
+     "التأثير",
+     "خطر = تأثير × احتمالية"
+    ],
+    "reveal": "<b>مصفوفة المخاطر</b>: محور <b>الاحتمالية</b> ومحور <b>التأثير</b>، و<b>الخطر = التأثير × الاحتمالية</b>. الأحمر = أولوية قصوى (نعالجه الأول). الهدف: نوزّع الموارد المحدودة على الأخطر مش على كل حاجة بالتساوي.",
+    "link": "Risk matrix",
+    "prompt": "A large wall grid of nine squares, bottom-left squares pale grey and top-right squares deep red; a manager placing small cards on the grid: a cracked server card in the top-right, a spilled coffee card in the bottom-left."
+   },
+   {
+    "pos": "before:quiz",
+    "title": "مشهد ٣ — بعد ما العاصفة عدّت",
+    "img": "/img/s07-scene3.png",
+    "q": "الهجوم خلص، الأنظمة رجعت، والفريق قاعد في اجتماع صباحي بيرسم تايم لاين ويحدّث ملف. أنهي مرحلة دي؟ ولو عدّوها — إيه اللي هيحصل الشهر الجاي؟",
+    "think": [
+     "الدروس المستفادة",
+     "تحديث خطة الاستعداد",
+     "لو اتعدّت: نفس الهجوم يتكرّر"
+    ],
+    "reveal": "<b>الدروس المستفادة</b>: تحليل ما بعد الحادث وتحديث الخطة والضوابط. هي اللي بتقفل الدايرة وترجّعنا لـ<b>الاستعداد</b> أقوى. لو اتعدّت، نفس الثغرة تتكرّر — وده سبب رسم المراحل كـ<b>دورة</b> مش خط مستقيم.",
+    "link": "Lessons learned",
+    "prompt": "A bright morning meeting room: the same IT team, relaxed, around a whiteboard with a timeline drawn in marker, one person updating a binder, another adding a new rule to a server rack with a small red tag."
+   }
+  ],
+  "sparks": [
+   {
+    "pos": "after:timeline",
+    "q": "سؤال مفاجئ: موظف نسي لابتوب الشركة في تاكسي — ده «حادث أمني» ولا مجرد فقدان جهاز؟",
+    "reveal": "حادث أمني! لأن التعريف: أي حدث يهدّد <b>السرية أو السلامة أو التوافر (CIA)</b> للمعلومات. اللابتوب فيه بيانات = تهديد للسرية. أول إجراء: إبلاغ + مسح عن بُعد + تغيير كلمات المرور."
+   },
+   {
+    "pos": "after:table",
+    "q": "سؤال مفاجئ: الفرق بين «الاحتواء» و«الاستئصال» — مش نفس الحاجة؟",
+    "reveal": "لأ. <b>الاحتواء</b> = وقف النزيف (عزل الجهاز، قطع الاتصال). <b>الاستئصال</b> = إزالة السبب الجذري (مسح البرمجية الخبيثة، سد الثغرة، إلغاء الحسابات المخترقة). الأولى سريعة ومؤقتة، التانية جذرية."
+   }
+  ],
+  "story": {
+   "pos": "after:objectives",
+   "title": "الإطفائي والمهندس — بالمصري",
+   "paras": [
+    "فكّر في الإطفاء: مفيش حد بيستنى الحريق عشان يبتدي يشتري خراطيم. بيتدرّبوا ويجهّزوا الأول (<b>الاستعداد</b>). لما الإنذار يرنّ (<b>الاكتشاف</b>) بيقفلوا الغاز ويعزلوا الدور (<b>الاحتواء</b>)، يطفوا النار من جذورها (<b>الاستئصال</b>)، يرجّعوا الناس للمبنى (<b>التعافي</b>)، وبعدين يكتبوا تقرير: ليه حصل وإزاي نمنعه (<b>الدروس المستفادة</b>).",
+    "وقبل كل ده في <b>إدارة المخاطر</b>: نحدّد الأصول، نحدّد التهديدات، نقدّر الاحتمالية والتأثير، ونرتّب الأولويات بالمصفوفة. الخطر العالي ناخد له ضوابط قوية، والمنخفض ممكن نقبله.",
+    "جملة الامتحان: «الاستجابة الفعّالة للحوادث مش رد فعل — دي عملية مخطّطة ومتكرّرة». لو كتبت المراحل الست بالترتيب مع مثال لكل واحدة — الدرجة كاملة."
+   ]
+  }
+ },
+ "8": {
+  "cover": "/img/s08-cover.png",
+  "scenes": [
+   {
+    "pos": "after:hook",
+    "title": "مشهد ١ — المطعم بتلات طوابق",
+    "img": "/img/s08-scene1.png",
+    "q": "الزبون طلب طبق من المنيو، الجرسون أخد الطلب للمطبخ، المطبخ جاب المكونات من المخزن ورجّع الطبق. طابق كل واحد فيهم على طبقات تطبيق الويب التلاتة!",
+    "think": [
+     "الصالة = ؟",
+     "المطبخ = ؟",
+     "المخزن = ؟"
+    ],
+    "reveal": "الصالة والمنيو = <b>الواجهة الأمامية (Frontend)</b> اللي المستخدم بيشوفها. المطبخ = <b>الخلفية (Backend)</b> اللي بتنفّذ المنطق. المخزن = <b>طبقة البيانات (Database)</b>. والجرسون = <b>الطلب والاستجابة (Request/Response)</b> بين الطبقات.",
+    "link": "Three-tier",
+    "prompt": "A restaurant drawn as a cutaway: dining hall with a customer reading a menu and a waiter taking the order, a busy kitchen behind the wall, and a cold storage room with shelves of labelled jars underneath; a waiter carrying a tray with a red dish between floors."
+   },
+   {
+    "pos": "after:flow",
+    "title": "مشهد ٢ — رحلة كلمة بحث",
+    "img": "/img/s08-scene2.png",
+    "q": "كتبت كلمة في مربع البحث وضغطت Enter. الطيارة الورقية عدّت على برج لافتات، دخلت مبنى سيرفر، نزلت أرشيف، ورجعت شايلة كروت. رتّب الرحلة بمصطلحات الدرس — وإيه دور البرج؟",
+    "think": [
+     "Request",
+     "DNS",
+     "Query → Results → Render"
+    ],
+    "reveal": "المتصفح يبعت <b>HTTP Request</b> ← <b>DNS</b> يحوّل اسم الموقع لعنوان IP (البرج) ← الخادم يستقبل ← الخلفية تعمل <b>Query</b> على قاعدة البيانات ← النتائج ترجع كـ<b>Response</b> (غالبًا JSON/HTML) ← المتصفح <b>يعرض (Render)</b> الصفحة. كل ده في أجزاء من الثانية.",
+    "link": "Search flow",
+    "prompt": "A small paper airplane leaving a laptop, flying over a city, passing a signpost tower (DNS), entering a tall server building, going down into an archive where a librarian pulls a drawer, then flying back carrying a stack of tiny cards."
+   },
+   {
+    "pos": "before:quiz",
+    "title": "مشهد ٣ — الصفحة اللي اتغيّرت من غير ما تتحمّل",
+    "img": "/img/s08-scene3.png",
+    "q": "بتعمل Scroll في الفيد، ومنشورات جديدة بتنزل من غير ما الصفحة كلها تتحمّل تاني. الفرق ده بين إيه وإيه؟ وإيه اللي السيرفر بعته بالظبط؟",
+    "think": [
+     "موقع ثابت vs تطبيق ويب",
+     "بيانات بس مش صفحة",
+     "JSON"
+    ],
+    "reveal": "ده <b>تطبيق ويب تفاعلي</b> مش <b>موقع ثابت</b>: الواجهة بتطلب <b>بيانات بس</b> من الخلفية (عبر API، غالبًا بصيغة JSON) وتحدّث جزء من الصفحة. الموقع الثابت بيرجّع صفحة HTML كاملة كل مرة.",
+    "link": "Web app vs website",
+    "prompt": "A person on a smartphone looking at a social feed; new cards slide into the feed from the top while the rest of the page stays still; in the background a faint server sending a tiny packet rather than a whole page."
+   }
+  ],
+  "sparks": [
+   {
+    "pos": "after:cards",
+    "q": "سؤال مفاجئ: لو قاعدة البيانات وقعت — المستخدم هيشوف إيه في الواجهة؟",
+    "reveal": "الواجهة هتتحمّل (لأنها على جهازه/خادم الملفات) لكن أي حاجة محتاجة بيانات هتفشل — غالبًا خطأ 500 من الخلفية. ده بيوضّح إن الطبقات <b>مستقلة لكن معتمدة</b> على بعض — ميزة الفصل: نصلّح طبقة من غير ما نلمس الباقي."
+   },
+   {
+    "pos": "after:table",
+    "q": "سؤال مفاجئ: ليه منعملش كل حاجة في المتصفح ونستغنى عن الخلفية؟",
+    "reveal": "لأن المتصفح عند المستخدم = <b>مش موثوق</b> (يقدر يعدّل الكود)، ومفيهوش البيانات المشتركة بين المستخدمين. الخلفية بتحمي المنطق الحسّاس والبيانات، وبتطبّق الصلاحيات. القاعدة: الواجهة للتجربة، الخلفية للثقة."
+   }
+  ],
+  "story": {
+   "pos": "after:objectives",
+   "title": "إيه اللي بيحصل لما تفتح موقع؟ — بالمصري",
+   "paras": [
+    "تطبيق الويب زي شركة فيها تلات أقسام. <b>الواجهة الأمامية</b> هي الاستقبال: الأزرار والألوان والنماذج اللي بتشوفها (HTML/CSS/JS). <b>الخلفية</b> هي المكاتب جوّه: بتتحقق من الباسورد وتحسب وتقرّر. و<b>قاعدة البيانات</b> هي الأرشيف اللي كل حاجة متخزّنة فيه.",
+    "التلاتة بيتكلّموا بـ<b>طلب واستجابة</b>: الواجهة تطلب، الخلفية تنفّذ وتسأل قاعدة البيانات، وترجّع النتيجة. الفصل ده بيخلّي كل قسم يتطوّر لوحده — وبيخلّي الشغل يتوزّع على مطوّري واجهة ومطوّري خلفية.",
+    "والفرق بين «موقع» و«تطبيق ويب»: الموقع بيعرض، التطبيق بيتفاعل ويخزّن حالتك. سؤال الامتحان المفضّل: ارسم الطبقات التلاتة واكتب وظيفة كل واحدة مع مثال."
+   ]
+  }
+ },
+ "9": {
+  "cover": "/img/s09-cover.png",
+  "scenes": [
+   {
+    "pos": "after:hook",
+    "title": "مشهد ١ — الشباك والأرقام",
+    "img": "/img/s09-scene1.png",
+    "q": "الزبون بعت طلب، والموظف ردّ عليه بكارت مختوم. مرة الختم صح، مرة الموظف رفع كتفه «مش لاقي»، ومرة الختم اتكسر. التلات حالات دي أرقامها كام في HTTP؟",
+    "think": [
+     "200",
+     "404",
+     "500"
+    ],
+    "reveal": "<b>200 OK</b> = تم بنجاح. <b>404 Not Found</b> = الطلب سليم لكن المورد مش موجود. <b>500 Internal Server Error</b> = مشكلة عند السيرفر نفسه. الفئات: 2xx نجاح، 4xx خطأ من العميل، 5xx خطأ من الخادم.",
+    "link": "Status codes",
+    "prompt": "A service counter: a customer hands a small card to a clerk; the clerk returns a stamped card; three stamped cards shown on the counter: one with a green tick, one with a shrugging drawn face, one with a cracked seal; a queue of other customers."
+   },
+   {
+    "pos": "after:codes",
+    "title": "مشهد ٢ — بطاقة بريدية ولا ظرف مقفول؟",
+    "img": "/img/s09-scene2.png",
+    "q": "الأول كتب طلبه على بطاقة بريدية مكشوفة، والتاني حط استمارة جوّه ظرف. أنهي واحد GET وأنهي واحد POST؟ وأنهي واحد تستخدمه لتسجيل الدخول؟",
+    "think": [
+     "GET في الـ URL",
+     "POST في الـ Body",
+     "تسجيل الدخول = POST"
+    ],
+    "reveal": "<b>GET</b> = البطاقة: بيجيب بيانات والمعاملات باينة في الرابط. <b>POST</b> = الظرف: بيبعت بيانات في جسم الطلب لإنشاء أو إرسال نموذج. تسجيل الدخول دايمًا POST (ومع HTTPS عشان الظرف يبقى مقفول فعلًا).",
+    "link": "GET vs POST",
+    "prompt": "Two people sending messages: one writes a request on an open postcard visible to everyone at the post office, the other puts a filled form inside a sealed envelope; a clerk receiving both."
+   },
+   {
+    "pos": "before:quiz",
+    "title": "مشهد ٣ — الجرسون اللي بيكلّم مطبخ تاني",
+    "img": "/img/s09-scene3.png",
+    "q": "تطبيق الطقس بتاعك ما عندوش أقمار صناعية… بس بيعرض الجو صح. الجرسون ده بياخد الأكل من مطبخ شركة تانية عبر شباك صغير. الشباك ده اسمه إيه؟ والورقة اللي معاه صيغتها إيه غالبًا؟",
+    "think": [
+     "API",
+     "JSON",
+     "مفتاح/قيمة"
+    ],
+    "reveal": "الشباك = <b>API (واجهة برمجة التطبيقات)</b>: عقد يسمح لتطبيق يطلب خدمة من تطبيق تاني من غير ما يعرف تفاصيله. الورقة = <b>JSON</b>: صيغة نصية خفيفة بأزواج مفتاح/قيمة يفهمها أي لغة برمجة. مثال: {\"city\":\"Cairo\",\"temp\":31}.",
+    "link": "API & JSON",
+    "prompt": "A restaurant waiter standing between a dining room and a small window in the wall; through the window a completely different kitchen in another building passes a dish; the waiter holds a short printed slip with a few labelled fields."
+   }
+  ],
+  "sparks": [
+   {
+    "pos": "after:compare",
+    "q": "سؤال مفاجئ: مين اللي بيبدأ الكلام دايمًا — العميل ولا الخادم؟",
+    "reveal": "<b>العميل</b>. في نموذج Client/Server الخادم بيستنى ويرد، ومبيبعتش من نفسه (الاستثناءات زي WebSockets خارج المنهج). عشان كده بنقول «طلب ← استجابة» مش العكس."
+   },
+   {
+    "pos": "after:table",
+    "q": "سؤال مفاجئ: ليه JSON وليس ملف Word أو Excel لتبادل البيانات بين التطبيقات؟",
+    "reveal": "لأنه <b>نصّي، خفيف، مستقل عن اللغة</b>، وسهل القراءة للإنسان والآلة. أي لغة فيها مكتبة تقرأه وتكتبه. Word/Excel صيغ معقّدة ومرتبطة ببرامج."
+   }
+  ],
+  "story": {
+   "pos": "after:objectives",
+   "title": "محادثة بين متصفح وخادم — بالمصري",
+   "paras": [
+    "المتصفح: «لو سمحت عايز صفحة /products» — ده <b>طلب GET</b>. الخادم: «اتفضل، 200، وأهي الصفحة». المتصفح: «عايز أبعت بيانات تسجيل الدخول» — ده <b>POST</b> وبياناته في جسم الطلب. الخادم: «200 أهلًا بيك» أو «401 مش مصرّح».",
+    "لو طلبت صفحة مش موجودة: <b>404</b>. لو الخادم نفسه وقع في مشكلة: <b>500</b>. دي لغة HTTP — بروتوكول عديم الحالة، كل طلب مستقل، وبيشتغل فوق TLS لما يبقى HTTPS.",
+    "ولما التطبيق محتاج خدمة من تطبيق تاني (خرايط، دفع، طقس) بيكلّمه عبر <b>API</b> ويتبادلوا بيانات بصيغة <b>JSON</b>. الامتحان: فرّق GET/POST، فسّر 200/404/500، عرّف API وJSON مع مثال."
+   ]
+  }
+ },
+ "10": {
+  "cover": "/img/s10-cover.png",
+  "scenes": [
+   {
+    "pos": "after:hook",
+    "title": "مشهد ١ — البيت بتلات فرق شغل",
+    "img": "/img/s10-scene1.png",
+    "q": "البنّا بيرصّ الطوب، النقّاش بيلوّن ويعلّق ستاير، والكهربائي بيركّب جرس ولمبات بتنوّر لما تدوس. طابق كل واحد على HTML وCSS وJavaScript — وقول إيه اللي يحصل لو شلنا الكهربائي.",
+    "think": [
+     "HTML = هيكل",
+     "CSS = شكل",
+     "JS = سلوك"
+    ],
+    "reveal": "<b>HTML</b> = الهيكل والمحتوى (الطوب). <b>CSS</b> = المظهر: ألوان، خطوط، تخطيط. <b>JavaScript</b> = السلوك والتفاعل (الجرس اللي بيرنّ). من غير JS الصفحة شغّالة وشكلها حلو — بس ما بتردّش على أي ضغطة.",
+    "link": "HTML/CSS/JS",
+    "prompt": "A cutaway house: builders laying the brick structure on one side, painters applying colours and curtains in the middle, and an electrician wiring a doorbell and lights on the other side; a small finished model of the house on a table."
+   },
+   {
+    "pos": "after:compare",
+    "title": "مشهد ٢ — القارئ اللي مش بيشوف",
+    "img": "/img/s10-scene2.png",
+    "q": "طالب كفيف بيستخدم قارئ شاشة. الصفحة الأولى مقسّمة لكتل واضحة (رأس، قائمة، محتوى، تذييل) والتانية كتلة واحدة رمادية. أنهي صفحة هيفهمها القارئ؟ وإيه اسم الممارسة دي؟ ومين كمان بيستفيد منها غير الطالب؟",
+    "think": [
+     "HTML الدلالي",
+     "<header> <nav> <main> <footer>",
+     "محركات البحث!"
+    ],
+    "reveal": "<b>HTML الدلالي (Semantic HTML)</b>: وسوم بتوصف المعنى زي header/nav/main/footer بدل div في كل حتة. قارئ الشاشة بينتقل بينها، و<b>محركات البحث (SEO)</b> كمان بتفهم الصفحة أحسن. إمكانية الوصول مش رفاهية — دي جودة.",
+    "link": "Semantic HTML",
+    "prompt": "A blind student wearing headphones in front of a laptop; from the screen, a page is drawn as clearly labelled blocks (a top band, a side column, a main area, a bottom band) flowing into the headphones as sound waves; next to it a second page drawn as one undifferentiated grey block."
+   },
+   {
+    "pos": "before:quiz",
+    "title": "مشهد ٣ — نفس الموقع على تلات شاشات",
+    "img": "/img/s10-scene3.png",
+    "q": "المصمّمة رسمت نسخة الموبايل الأول، وبعدين كبّرتها للتابلت والديسكتوب. الأسلوب ده اسمه إيه؟ وإيه الفرق بينه وبين «التصميم المتجاوب»؟",
+    "think": [
+     "Mobile-first",
+     "Responsive",
+     "مين جزء من مين؟"
+    ],
+    "reveal": "<b>التصميم المتجاوب (Responsive)</b> = الصفحة تتأقلم مع أي حجم شاشة (Media Queries، شبكات مرنة). <b>Mobile-first</b> = استراتيجية جوّه المتجاوب: نبدأ بالأصغر والأهم ونضيف للأكبر. ليه؟ لأن أغلب الزيارات من الموبايل، والقيود بتجبرك تحدّد الأولويات.",
+    "link": "Responsive",
+    "prompt": "The same layout shown on a phone, a tablet and a desktop monitor side by side: on the phone the content stacks in one column, on the tablet two columns, on the desktop three columns with a side menu; a designer sketching the phone version first."
+   }
+  ],
+  "sparks": [
+   {
+    "pos": "after:cards",
+    "q": "سؤال مفاجئ: React إطار عمل ولا مكتبة؟ وإيه الفرق أصلًا؟",
+    "reveal": "React رسميًا <b>مكتبة</b> لبناء الواجهات (إنت اللي بتنادي عليها وتختار باقي الأدوات). <b>إطار العمل</b> (زي Angular أو Vue بشكل أشمل) بيفرض هيكل كامل وهو اللي بينادي كودك. القاعدة: المكتبة بتناديها، الإطار بيناديك."
+   },
+   {
+    "pos": "after:table",
+    "q": "سؤال مفاجئ: صورة من غير نص بديل (alt) — بتأثّر على مين؟",
+    "reveal": "على اتنين: مستخدم قارئ الشاشة (مش هيعرف الصورة فيها إيه) ومحرك البحث (مش هيفهرسها صح). alt نصّي قصير وصفي بيحقّق <b>إمكانية الوصول</b> و<b>SEO</b> مع بعض — وده مثال الكتاب."
+   }
+  ],
+  "story": {
+   "pos": "after:objectives",
+   "title": "تلات لغات لصفحة واحدة — بالمصري",
+   "paras": [
+    "أي صفحة ويب بتتبني بتلات لغات بيكمّلوا بعض: <b>HTML</b> بيقول «إيه ده؟» (عنوان، فقرة، صورة، زر)، <b>CSS</b> بيقول «شكله إيه؟» (أحمر، كبير، في النص)، و<b>JavaScript</b> بيقول «يعمل إيه لما تلمسه؟».",
+    "ولما نكتب HTML بوسوم لها معنى (<b>Semantic</b>) الصفحة بتبقى مفهومة للإنسان والآلة: قارئ الشاشة للكفيف، ومحرك البحث لـ<b>SEO</b>. ولما نخلّيها تتأقلم مع أي شاشة (<b>Responsive</b>) ونبدأ بالموبايل (<b>Mobile-first</b>) بنوصل لكل الناس.",
+    "وعشان منبنيش كل حاجة من الصفر، في <b>مكتبات وأطر عمل</b> زي React وVue. الامتحان بيسأل: دور كل لغة، فايدة الدلالية، تعريف المتجاوب، والفرق مكتبة/إطار."
+   ]
+  }
+ },
+ "11": {
+  "cover": "/img/s11-cover.png",
+  "scenes": [
+   {
+    "pos": "after:hook",
+    "title": "مشهد ١ — العيلة وإعلان المحل",
+    "img": "/img/s11-scene1.png",
+    "q": "العيلة فتحت محل جديد وعايزين يعلنوا. الأب بيقول تليفزيون، البنت بتقول سوشيال ميديا، التيتة بتقول جرنال. مين صح؟ وإيه التلات أسئلة اللي لازم يسألوها قبل ما يختاروا؟",
+    "think": [
+     "الرسالة إيه؟",
+     "الجمهور مين؟",
+     "الموارد قد إيه؟"
+    ],
+    "reveal": "محدش «صح» لوحده — الاختيار بيعتمد على <b>الرسالة</b> و<b>الجمهور</b> و<b>الموارد</b>. التليفزيون وصول واسع بس غالي واتجاه واحد؛ السوشيال تفاعلي ورخيص بس بيوصل لفئة معيّنة؛ الجرنال لجمهور أكبر سنًا ومحلي. والأقوى: <b>دمج أكتر من وسيلة</b>.",
+    "link": "Choosing media",
+    "prompt": "An Egyptian family around a dinner table debating; on the table a newspaper, a radio, a television remote, a laptop and a phone; the father points at the television, the daughter at the phone, the grandmother at the newspaper."
+   },
+   {
+    "pos": "after:compare",
+    "title": "مشهد ٢ — الراديو اللي بيتسمع وإنت سايق",
+    "img": "/img/s11-scene2.png",
+    "q": "نفس الخبر وصل للسوّاق من الراديو، وللراكب من الجرنال، ولناس في الشارع من شاشة. إيه الميزة الفريدة اللي خلّت الراديو هو المناسب للسوّاق بالذات؟ وإيه الميزة الفريدة للجرنال؟",
+    "think": [
+     "بيتسمع أثناء الحركة",
+     "ما يحتاجش شبكة",
+     "التليفزيون صوت وصورة"
+    ],
+    "reveal": "<b>الراديو</b>: يُستهلك أثناء التنقّل والعمل بدون انتباه بصري. <b>الصحيفة</b>: تُقرأ في أي وقت بدون كهرباء أو شبكة ويمكن حفظها. <b>التليفزيون</b>: صوت وصورة وتأثير عاطفي لجمهور عريض. كل وسيلة لها «ميزة تفوّق» — الامتحان بيسأل عنها بالاسم.",
+    "link": "Traditional media",
+    "prompt": "A microbus driver in Cairo traffic listening to the radio with one hand on the wheel; beside him a passenger reading a newspaper; on a billboard outside a television screen; all three receiving the same announcement in different forms."
+   },
+   {
+    "pos": "before:quiz",
+    "title": "مشهد ٣ — الموقع اللي بيردّ عليك",
+    "img": "/img/s11-scene3.png",
+    "q": "الشخص كتب تعليق تحت مقال، والكاتب ردّ عليه. وعلى نفس الصفحة فيديو وصوت وصور واستمارة. إيه الميزتين اللي بيفرّقوا الموقع عن التليفزيون والجرنال؟ وإيه عيبه الوحيد الواضح؟",
+    "think": [
+     "تعدد الوسائط",
+     "اتجاهين",
+     "محتاج شبكة وجهاز"
+    ],
+    "reveal": "<b>الموقع الإلكتروني</b>: (1) <b>تعدد الوسائط</b> — نص وصوت وفيديو وصور في مكان واحد، (2) <b>تواصل ثنائي الاتجاه</b> — نماذج وتعليقات وبحث. العيب: يحتاج اتصال إنترنت وجهاز ومهارة. والإيميل للرسائل الموجّهة لأشخاص بعينهم، والسوشيال للنشر والمشاركة السريعة.",
+    "link": "Website as medium",
+    "prompt": "A person typing a comment under an article on a laptop; a reply appears from the article's author; around the screen small icons-free panels showing a video player, an audio player, a photo gallery and a form, all on the same page."
+   }
+  ],
+  "sparks": [
+   {
+    "pos": "after:table",
+    "q": "سؤال مفاجئ: البريد الإلكتروني وسيلة «جماهيرية» زي التليفزيون؟",
+    "reveal": "لأ — البريد الإلكتروني وسيلة <b>موجّهة</b>: بيوصل لأشخاص محدّدين بالاسم، ويصلح للرسائل الرسمية والمتابعة. التليفزيون <b>جماهيري</b> لجمهور عريض غير محدّد. الفرق في «لمين؟»."
+   },
+   {
+    "pos": "after:cards",
+    "q": "سؤال مفاجئ: مدرسة عايزة تبلّغ أولياء الأمور بموعد الامتحانات بكرة الصبح — تستخدم إيه؟ وليه مش موقع المدرسة بس؟",
+    "reveal": "رسالة موجّهة وعاجلة: <b>إيميل/رسائل + منشور سوشيال</b>، وتفاصيل كاملة على <b>الموقع</b>. الموقع لوحده مش كفاية لأن ولي الأمر مش هيدخل يدوّر من نفسه — الموقع «سحب» والرسالة «دفع». دمج الوسائل = الإجابة النموذجية."
+   }
+  ],
+  "story": {
+   "pos": "after:objectives",
+   "title": "الرسالة قبل الوسيلة — بالمصري",
+   "paras": [
+    "قبل ما تسأل «أنشر فين؟» اسأل «بقول إيه ولمين وبإيه؟». <b>الرسالة</b>: خبر عاجل ولا شرح طويل؟ <b>الجمهور</b>: شباب على الموبايل ولا كبار بيقروا جرنال؟ <b>الموارد</b>: ميزانية إعلان تليفزيون ولا صفحة مجانية؟",
+    "بعدين اعرف قوة كل وسيلة: <b>التليفزيون</b> صوت وصورة لجمهور ضخم (اتجاه واحد، غالي). <b>الراديو</b> يتسمع في الحركة. <b>الصحيفة</b> أوفلاين ومحفوظة. <b>الموقع</b> كل الوسائط + تفاعل. <b>الإيميل</b> موجّه. <b>السوشيال</b> نشر ومشاركة سريعة.",
+    "والقاعدة الذهبية في الكتاب: <b>مفيش وسيلة تكفي لوحدها</b> — الدمج بيغطّي نقاط ضعف كل واحدة. في المقالي: اختار وسيلتين وبرّر بالرسالة والجمهور والموارد."
+   ]
+  }
+ },
+ "12": {
+  "cover": "/img/s12-cover.png",
+  "scenes": [
+   {
+    "pos": "after:hook",
+    "title": "مشهد ١ — التطبيق اللي اتعمل من غير ما حد يسأل الناس",
+    "img": "/img/s12-scene1.png",
+    "q": "المطوّر عمل تطبيق صيدلية شكله رائع… والجمهور كبار سن مش شايفين الأزرار. اللوحة ورا المطوّر فاضية — إيه اللي كان المفروض يبقى عليها؟ وإيه اسم المنهجية اللي كانت هتمنع ده؟",
+    "think": [
+     "بحث مع المستخدمين",
+     "Persona",
+     "UCD"
+    ],
+    "reveal": "<b>التصميم المتمركز حول المستخدم (UCD)</b>: <b>افهم</b> المستخدم (بحث، مقابلات) ← <b>صمّم</b> ← <b>اختبر</b> معاه ← <b>حسّن</b> — وكرّر. اللوحة كان لازم يكون عليها <b>Persona</b> مبنية على بحث حقيقي: «سميرة، 65 سنة، نظرها ضعيف، بتستخدم الموبايل للواتساب بس».",
+    "link": "UCD",
+    "prompt": "A proud developer unveiling a polished app on a big screen to an audience of elderly Egyptian users who look confused, squinting at tiny buttons; one user holding the phone far from their face; a small sticky note board behind them completely empty."
+   },
+   {
+    "pos": "after:cards",
+    "title": "مشهد ٢ — الصفحة اللي العين بتتوه فيها",
+    "img": "/img/s12-scene2.png",
+    "q": "البوستر الشمال كل حاجة فيه بنفس الحجم ومبعزقة، واليمين عينك عرفت تبدأ منين على طول. الأربع مبادئ اللي اتطبّقت على اليمين إيه؟ (تلميح: CRAP)",
+    "think": [
+     "Contrast",
+     "Repetition",
+     "Alignment",
+     "Proximity"
+    ],
+    "reveal": "<b>التباين (Contrast)</b>: العنوان كبير والمهم واضح. <b>التكرار (Repetition)</b>: نفس الألوان والخطوط. <b>المحاذاة (Alignment)</b>: كل عنصر على شبكة. <b>التقارب (Proximity)</b>: العناصر المرتبطة قريبة من بعض. لو حفظت الأربعة بأمثلة — سؤال مضمون.",
+    "link": "CRAP",
+    "prompt": "Two posters side by side on a wall: the left one cluttered with elements scattered at random sizes and misaligned; the right one with a clear large headline, consistent small elements, everything aligned to a grid, related items grouped close together with one red highlight."
+   },
+   {
+    "pos": "before:quiz",
+    "title": "مشهد ٣ — الرسم بالقلم الرصاص قبل الكود",
+    "img": "/img/s12-scene3.png",
+    "q": "المصمّمة رسمت الشاشة مربعات وخطوط بالرصاص من غير ألوان ولا صور، واللابتوب مقفول. الرسم ده اسمه إيه؟ وليه مفيهوش ألوان؟ وإيه الخطوة اللي بعده؟",
+    "think": [
+     "Wireframe",
+     "التركيز على الهيكل",
+     "Prototype → اختبار"
+    ],
+    "reveal": "<b>الإطار السلكي (Wireframe)</b>: مخطط منخفض الدقة للهيكل وترتيب العناصر — من غير ألوان عشان النقاش يبقى عن الوظيفة مش الذوق، وعشان التعديل رخيص. بعده <b>نموذج أولي (Prototype)</b> قابل للنقر، وبعده <b>اختبار قابلية الاستخدام</b> مع مستخدمين حقيقيين.",
+    "link": "Wireframe",
+    "prompt": "A designer sketching rough boxes and lines on paper to represent a phone screen layout, grey pencil only, with a single red marker circle on one button; a laptop closed beside the paper; a colleague giving a thumbs-up over the sketch."
+   }
+  ],
+  "sparks": [
+   {
+    "pos": "after:compare",
+    "q": "سؤال مفاجئ: Persona هي «المستخدم المثالي اللي بنتمناه»؟",
+    "reveal": "غلط — وده فخ الكتاب. الـPersona <b>شخصية تمثيلية مبنية على بحث حقيقي</b> (مقابلات، بيانات) لمستخدم فعلي بأهدافه وإحباطاته. لو اتخيلتها من دماغك بقت «افتراض» وبتضلّل التصميم."
+   },
+   {
+    "pos": "after:table",
+    "q": "سؤال مفاجئ: قابلية الاستخدام وإمكانية الوصول — نفس الحاجة؟",
+    "reveal": "لأ. <b>قابلية الاستخدام (Usability)</b>: سهولة وكفاءة ورضا لعموم المستخدمين. <b>إمكانية الوصول (Accessibility)</b>: إن ذوي الإعاقة (بصرية، حركية، سمعية) يقدروا يستخدموا المنتج — تباين كافي، نص بديل، تنقل بالكيبورد. التانية جزء لازم من الأولى."
+   }
+  ],
+  "story": {
+   "pos": "after:objectives",
+   "title": "صمّم للناس مش لنفسك — بالمصري",
+   "paras": [
+    "أكبر غلطة في التصميم إنك تفترض إن المستخدم زيّك. <b>UCD</b> بيقول: ابدأ بالناس. اعمل بحث، لخّصه في <b>Persona</b> حقيقية، وارجع لها في كل قرار: «سميرة هتعرف تدوس هنا؟».",
+    "بعدين ارسم <b>Wireframe</b> بالرصاص — رخيص وسريع ويتعدّل في دقيقة — واعمل <b>Prototype</b> واختبره مع 5 مستخدمين. هتتفاجئ بقد إيه حاجات «واضحة» عندك مش واضحة عندهم.",
+    "ولما تيجي تلوّن وترتّب، استخدم <b>CRAP</b>: تباين، تكرار، محاذاة، تقارب. ومتنساش <b>إمكانية الوصول</b>. سؤال الامتحان: اشرح مراحل UCD بمثال، وعرّف Persona وWireframe، واذكر مبادئ CRAP."
+   ]
+  }
+ },
+ "13": {
+  "cover": "/img/s13-cover.png",
+  "scenes": [
+   {
+    "pos": "after:hook",
+    "title": "مشهد ١ — الأرقام بتقول «فين» والناس بتقول «ليه»",
+    "img": "/img/s13-scene1.png",
+    "q": "الداشبورد بتقول إن 80% من الناس بيسيبوا الموقع عند صفحة الدفع. بس مش بتقول ليه. المستخدم على اليمين واقف قدّام الاستمارة ومكشّر. النوعين من البحث دول اسمهم إيه؟ وليه محتاجين الاتنين؟",
+    "think": [
+     "كمي: كام؟ فين؟",
+     "نوعي: ليه؟ إزاي؟",
+     "الدمج"
+    ],
+    "reveal": "<b>البحث الكمي (Quantitative)</b>: أرقام من التحليلات — بيكشف <b>فين</b> المشكلة. <b>البحث النوعي (Qualitative)</b>: ملاحظة ومقابلات واختبارات قابلية استخدام — بيكشف <b>ليه</b>. الكتاب صريح: الأفضل <b>دمج الاتنين</b>.",
+    "link": "Qual vs Quant",
+    "prompt": "Left: an analyst at a dashboard where a funnel chart shows many people entering at the top and very few exiting at the bottom, pointing at a sharp drop in the middle. Right: a user at a laptop, frowning at a checkout form, a researcher beside them taking notes."
+   },
+   {
+    "pos": "after:metrics",
+    "title": "مشهد ٢ — التلات أرقام على الحيطة",
+    "img": "/img/s13-scene2.png",
+    "q": "محل فيه تلات عدّادات: الناس اللي دخلت، الناس اللي رجعت من على الباب فورًا، والناس اللي خرجت بشنطة شراء. ترجمهم لمقاييس تحليلات الويب التلاتة — وأنهي واحد المدير قلقان منه؟",
+    "think": [
+     "Page Views",
+     "Bounce Rate",
+     "Conversion Rate"
+    ],
+    "reveal": "<b>مشاهدات الصفحة (Page Views)</b> = اللي دخلوا. <b>معدل الارتداد (Bounce Rate)</b> = اللي خرجوا من أول صفحة من غير تفاعل — ده اللي مقلق لو عالي. <b>معدل التحويل (Conversion Rate)</b> = اللي عملوا الهدف (شراء/تسجيل) ÷ الزوار × 100.",
+    "link": "Web analytics",
+    "prompt": "A wall with three simple gauges: one counting footsteps entering a shop door, one showing people who turned around at the entrance and left immediately, one showing people leaving with a shopping bag; a shop manager looking at the second gauge with concern."
+   },
+   {
+    "pos": "before:quiz",
+    "title": "مشهد ٣ — الخبير اللي بيراجع بالقايمة",
+    "img": "/img/s13-scene3.png",
+    "q": "الخبير بيراجع التطبيق بقايمة مبادئ، لقى شاشة تحميل بتلف من غير ما تقول وصلت لفين، فحط علامة حمرا. التقييم ده اسمه إيه؟ والمبدأ اللي اتكسر اسمه إيه؟ وهل ده بديل لاختبار المستخدمين؟",
+    "think": [
+     "Heuristic Evaluation",
+     "Visibility of system status",
+     "مش بديل — مكمّل"
+    ],
+    "reveal": "<b>التقييم الإرشادي (Heuristic Evaluation)</b>: خبراء بيفحصوا الواجهة مقابل مبادئ معروفة (نيلسن). المبدأ المكسور: <b>وضوح حالة النظام</b> — المستخدم لازم يعرف إيه اللي بيحصل. وهو <b>نوعي</b>، رخيص وسريع، لكن <b>مش بديل</b> لمشاهدة مستخدمين حقيقيين.",
+    "link": "Heuristics",
+    "prompt": "An expert reviewer alone at a desk with a printed checklist beside a laptop showing an app; the app shows a spinning loader with no indication of progress; the reviewer marks a red cross on the checklist item."
+   }
+  ],
+  "sparks": [
+   {
+    "pos": "after:compare",
+    "q": "سؤال مفاجئ: معدل ارتداد عالي دايمًا وحش؟",
+    "reveal": "مش دايمًا! صفحة مقال أو «رقم تليفون المحل» ممكن يكون المستخدم خد اللي عايزه وخرج مبسوط. المقياس لازم يتفسّر في <b>سياق هدف الصفحة</b> — وده بالظبط ليه الأرقام محتاجة بحث نوعي جنبها."
+   },
+   {
+    "pos": "after:table",
+    "q": "سؤال مفاجئ: اختبار قابلية الاستخدام مع 5 مستخدمين بس — ينفع؟",
+    "reveal": "أيوه، ومعروف إن 5 مستخدمين بيكشفوا أغلب المشاكل الكبيرة. البحث النوعي مش بيدوّر على «نسبة» — بيدوّر على <b>أنماط وأسباب</b>. عايز أرقام دقيقة؟ روح للكمي (تحليلات، استبيانات كبيرة)."
+   }
+  ],
+  "story": {
+   "pos": "after:objectives",
+   "title": "إزاي تعرف إن تصميمك شغّال؟ — بالمصري",
+   "paras": [
+    "خلّصت الموقع — مبروك. بس هو كويس؟ محدش يعرف غير المستخدمين. وعندك طريقتين تسألهم: <b>الكمي</b> — أرقام من <b>تحليلات الويب</b>: مشاهدات، معدل ارتداد، معدل تحويل، وقت على الصفحة. بيقولك فين المشكلة وبأي حجم.",
+    "و<b>النوعي</b> — تقعد مع مستخدم في <b>اختبار قابلية استخدام</b>، تعمل <b>مقابلات</b>، أو تخلّي <b>خبير يقيّم</b> بمبادئ إرشادية. بيقولك ليه المشكلة بتحصل وإزاي المستخدم بيفكّر.",
+    "الطالب الشاطر مش بيختار واحد — بيدمج: الأرقام بتحدّد فين تبص، والملاحظة بتفسّر اللي شفته. في الامتحان: فرّق بين النوعين بمثالين، عرّف التلات مقاييس، واشرح التقييم الإرشادي."
+   ]
+  }
+ },
+ "14": {
+  "cover": "/img/s14-cover.png",
+  "scenes": [
+   {
+    "pos": "after:hook",
+    "title": "مشهد ١ — الدايرة اللي مبتخلصش",
+    "img": "/img/s14-scene1.png",
+    "q": "الفريق لفّ الدايرة مرة وبيلفّها تاني، كل لفّة بيعدّوا على أربع محطات. المحطات دي اسمها إيه بالترتيب؟ وليه الدايرة مرسومة دايرة مش خط؟ وإيه اللي بيحصل في المحطة الرابعة بالذات؟",
+    "think": [
+     "Plan",
+     "Do",
+     "Check",
+     "Act"
+    ],
+    "reveal": "<b>دورة PDCA</b>: <b>خطّط</b> (هدف ومقياس) ← <b>نفّذ</b> (تجربة صغيرة) ← <b>افحص</b> (قارن النتائج بالهدف) ← <b>تصرّف</b> (اعتمد التغيير أو عدّله أو ألغيه). دايرة لأن <b>التحسين المستمر</b> مبيخلصش — كل لفّة بتبدأ من اللي اتعلّمناه.",
+    "link": "PDCA",
+    "prompt": "A team walking a circular path on a workshop floor through four stations: a planning table with sketches, a workbench where they build, a scale and measuring tools where they check, and a toolbox where they adjust; their previous lap drawn faded behind them."
+   },
+   {
+    "pos": "after:ab",
+    "title": "مشهد ٢ — الزرار الأحمر ولا الرمادي؟",
+    "img": "/img/s14-scene2.png",
+    "q": "واجهتين متطابقتين تمامًا، الفرق الوحيد لون المقبض. والناس بتتقسم بالتساوي. التجربة دي اسمها إيه؟ وإيه الشرطين اللي لو اتكسروا النتيجة متنفعش؟",
+    "think": [
+     "A/B Testing",
+     "تغيير واحد بس",
+     "المقياس يتحدّد قبل"
+    ],
+    "reveal": "<b>اختبار A/B</b>: نسختين، <b>تغيير واحد معزول</b>، جمهور متقارب، و<b>مقياس نجاح محدّد مسبقًا</b> (مثلًا معدل التحويل). لو غيّرت حاجتين مش هتعرف أنهي واحدة أثّرت، ولو اخترت المقياس بعد النتائج هتخدع نفسك.",
+    "link": "A/B testing",
+    "prompt": "Two identical shop windows side by side in a Cairo street, the only difference is a red door handle on one and a grey door handle on the other; two equal crowds of passers-by; a person with a clipboard counting how many enter each shop."
+   },
+   {
+    "pos": "before:quiz",
+    "title": "مشهد ٣ — الخمس محطات اللي بتبدأ بالإنصات",
+    "img": "/img/s14-scene3.png",
+    "q": "خمس حجارة في المية: الأولى بيسمعوا مستخدم، التانية بيكتبوا جملة واحدة، التالتة أفكار كتير طايرة، الرابعة نموذج كرتون، الخامسة مستخدم بيجرّب. المنهجية دي اسمها إيه؟ وإيه الفرق بينها وبين PDCA؟",
+    "think": [
+     "Design Thinking",
+     "تعاطف ← تحديد ← توليد ← نموذج ← اختبار",
+     "PDCA للتحسين، DT للابتكار"
+    ],
+    "reveal": "<b>التفكير التصميمي (Design Thinking)</b>: <b>تعاطف</b> ← <b>تحديد المشكلة</b> ← <b>توليد أفكار</b> ← <b>نموذج أولي</b> ← <b>اختبار</b>. بيبدأ بالإنسان وبيستكشف حلول جديدة. أما <b>PDCA</b> فبيحسّن حاجة موجودة بالقياس. الاتنين تكراريين — وبيتكاملوا.",
+    "link": "Design Thinking",
+    "prompt": "A design team following five stepping stones across a shallow stream: on the first stone one of them listens closely to a user, on the second they write a clear statement, on the third many sticky notes fly around, on the fourth they hold a cardboard prototype, on the fifth a user tries it."
+   }
+  ],
+  "sparks": [
+   {
+    "pos": "after:cycle",
+    "q": "سؤال مفاجئ: في PDCA — لو نتيجة «افحص» طلعت وحشة… ده فشل؟",
+    "reveal": "لأ، ده <b>تعلّم</b>. مرحلة «تصرّف» عندها تلات خيارات: اعتمد، عدّل، أو ألغي وابدأ لفّة جديدة بفرضية أفضل. التجربة الصغيرة اللي فشلت رخيصة — التغيير الكبير اللي اتعمل من غير فحص هو الغالي."
+   },
+   {
+    "pos": "after:table",
+    "q": "سؤال مفاجئ: فريق عمل A/B وغيّر لون الزرار ونصّه ومكانه مرة واحدة، والتحويل زاد 10%. إيه المشكلة؟",
+    "reveal": "النتيجة كويسة بس <b>مش قابلة للتفسير</b>: مش هتعرف إيه اللي أثّر — اللون ولا النص ولا المكان — فمش هتقدر تعيد استخدام الدرس في مكان تاني. القاعدة: متغيّر واحد لكل اختبار."
+   }
+  ],
+  "story": {
+   "pos": "after:objectives",
+   "title": "مفيش نسخة نهائية — بالمصري",
+   "paras": [
+    "أحسن المنتجات مش اتعملت صح من أول مرة — اتحسّنت بالتدريج. <b>التحسين التكراري</b> معناه: اعمل تغيير صغير، قيسه، اتعلّم، وكرّر. أداته المنظّمة هي <b>PDCA</b>: خطّط، نفّذ، افحص، تصرّف.",
+    "وعشان تقيس بأمانة في <b>اختبار A/B</b>: نسختين، فرق واحد بس، ومقياس متحدّد قبل ما تبدأ. ولما المشكلة نفسها مش واضحة أو محتاج ابتكار من الصفر، <b>التفكير التصميمي</b> بخمس مراحله بيبدأ بالإنصات للمستخدم.",
+    "وده الدرس الأخير في الترم: كل اللي درسناه — من الأمان للويب للتصميم — بيتحسّن بنفس الدايرة. في الامتحان: مراحل PDCA بمثال، شروط A/B، ومراحل التفكير التصميمي بالترتيب."
+   ]
+  }
+ }
+}

@@ -280,3 +280,44 @@ table.tb td:first-child{font-weight:900}
 .mt .m .ic svg{width:40px;height:40px}
 .wheel .c .ic svg{width:34px;height:34px}
 .mx .card .ic svg{width:22px;height:22px}
+
+/* ───────── v4: typographic (no-icon) pass + creative layer ───────── */
+.hd .num{font-family:Consolas,"Cairo",monospace;font-size:20px;letter-spacing:.02em;border-radius:14px}
+.card .idx{position:absolute;top:12px;left:16px;font-family:Consolas,monospace;font-size:13px;font-weight:900;color:#c9c9c9;letter-spacing:.08em}
+.flow .fs .ic{font-family:Consolas,monospace;font-size:14px;font-weight:900;color:var(--red);background:#fff5f5;border:1.5px solid #ffd7d8;border-radius:999px;padding:4px 12px;display:inline-block;margin-bottom:10px}
+.tip .ic{font-family:Consolas,monospace;font-size:13px;font-weight:900;color:#8a5a00;background:#fff;border:1.5px solid #ffe2a8;border-radius:999px;padding:3px 9px;flex:none;line-height:1.3}
+.sm .ck{width:12px;height:12px;border-radius:3px;background:var(--red);flex:none;margin-top:9px;display:inline-block}
+.title-slide.has-cover{display:grid;grid-template-columns:1fr 440px;gap:40px;align-items:center;text-align:right;padding:20px 20px 0 40px;height:calc(100% - 20px)}
+.title-slide.has-cover .logo{width:76px;height:76px;font-size:32px;border-radius:20px;margin-bottom:18px}
+.title-slide.has-cover h1{font-size:44px;max-width:none}
+.title-slide.has-cover .sub{text-align:right}
+.title-slide.has-cover .by{display:inline-flex;margin-top:26px}
+.title-slide .cover{width:440px;aspect-ratio:16/10;border-radius:20px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.2);border:5px solid #fff;align-self:center}
+.title-slide .cover img{width:100%;height:100%;object-fit:cover;display:block}
+.hook .big{position:absolute;left:50px;bottom:84px;width:400px;aspect-ratio:16/9;opacity:1;animation:none;border-radius:18px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.16);border:4px solid #fff}
+.hook .big img{width:100%;height:100%;object-fit:cover;display:block}
+.hook .q{max-width:720px}.hook .s{max-width:720px}
+/* scene */
+.scene{display:grid;grid-template-columns:560px 1fr;gap:28px;align-items:start}
+.scene .pic{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.16);border:4px solid #fff;aspect-ratio:16/9;background:#eee}
+.scene .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.scene .pic .tag{position:absolute;top:12px;right:12px;background:var(--red);color:#fff;font-weight:900;font-size:13px;padding:4px 12px;border-radius:999px}
+.scene .lbl{display:inline-block;font-family:Consolas,monospace;font-size:12px;font-weight:900;letter-spacing:.12em;color:var(--red);margin-bottom:6px}
+.scene .ask p{font-size:22px;font-weight:800;line-height:1.6;border-right:6px solid var(--red);padding-right:16px}
+.scene .think{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.scene .think span{background:#fff;border:1.5px dashed #bbb;border-radius:999px;padding:5px 14px;font-size:14.5px;font-weight:800;color:#555}
+.scene .rev{margin-top:18px;background:#111;color:#fff;border-radius:16px;padding:16px 20px}
+.scene .rev .lbl{color:#ff8a8c}.scene .rev p{font-size:16.5px;line-height:1.7;font-weight:600}.scene .rev b{color:#ffb3b4}
+/* spark */
+.spark{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;height:calc(100% - 10px);position:relative;padding-right:30px}
+.spark .k{position:absolute;left:60px;top:40px;font-family:Consolas,monospace;font-size:380px;font-weight:900;color:rgba(230,41,45,.08);line-height:1;pointer-events:none}
+.spark .q{font-size:40px;font-weight:900;line-height:1.5;max-width:900px;margin-top:22px;border-right:8px solid var(--red);padding-right:26px}
+.spark .rev{margin-top:30px;max-width:900px;background:#fff;border:1.5px solid var(--line);border-right:8px solid #111;border-radius:16px;padding:18px 24px;font-size:19px;line-height:1.75;font-weight:600;box-shadow:0 10px 26px rgba(0,0,0,.06)}
+.spark .rev b{color:var(--red)}
+/* story */
+.story{display:flex;flex-direction:column;gap:14px;max-width:1080px}
+.story .p{display:flex;gap:18px;align-items:flex-start;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:16px 22px;box-shadow:0 10px 24px rgba(0,0,0,.05)}
+.story .n{font-family:Consolas,monospace;font-size:28px;font-weight:900;color:#ddd;line-height:1;flex:none;margin-top:4px}
+.story p{font-size:18.5px;line-height:1.8;font-weight:600;color:#222}.story b{color:var(--red);font-weight:900}
+.hook .pill{align-self:flex-start}
+.hook .big{bottom:auto;top:150px;width:420px}
