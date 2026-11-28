@@ -1,11 +1,10 @@
-// Copy this over schema.prisma for production PostgreSQL:  cp prisma/schema.postgres.prisma prisma/schema.prisma
 // Prisma schema — SQLite for development. For production switch provider to "postgresql".
 generator client {
   provider = "prisma-client-js"
 }
 
 datasource db {
-  provider = "postgresql"
+  provider = "sqlite"
   url      = env("DATABASE_URL")
 }
 
