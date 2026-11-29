@@ -9,10 +9,16 @@ function LoginForm() {
   const [username, setU] = useState(""); const [password, setP] = useState(""); const [err, setErr] = useState(""); const [busy, setBusy] = useState(false);
   const submit = async (e: React.FormEvent) => {
     e.preventDefault(); setBusy(true); setErr("");
-    const r = await fetch("/api/auth/login", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ username, password }) });
-    const j = await r.json(); setBusy(false);
-    if (!r.ok) return setErr(j.error || "خطأ");
-    router.push(sp.get("next") || (j.role === "ADMIN" ? "/admin" : "/dashboard")); router.refresh();
+    try {
+      const r = await fetch("/api/auth/login", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ username, password }) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) return setErr(j.error || "تعذر تسجيل الدخول. تحقق من إعدادات قاعدة البيانات ثم حاول مرة أخرى.");
+      router.push(sp.get("next") || (j.role === "ADMIN" ? "/admin" : "/dashboard")); router.refresh();
+    } catch {
+      setErr("تعذر الاتصال بالخادم. حاول مرة أخرى بعد قليل.");
+    } finally {
+      setBusy(false);
+    }
   };
   return (
     <form onSubmit={submit} className="space-y-4" suppressHydrationWarning>

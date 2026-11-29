@@ -1,10 +1,10 @@
-// Prisma schema — SQLite for development. For production switch provider to "postgresql".
+// Prisma schema — PostgreSQL for production.
 generator client {
   provider = "prisma-client-js"
 }
 
 datasource db {
-  provider = "sqlite"
+  provider = "postgresql"
   url      = env("DATABASE_URL")
 }
 
